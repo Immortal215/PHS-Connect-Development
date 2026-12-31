@@ -1,6 +1,6 @@
 # PHS Connect
 
-Built by Prospect High School students, PHS Connect helps students find clubs, keep track of meetings, and stay in touch with their club members. It also includes the school schedule, flashcards, and a drawing board.
+Built by Prospect High School students, PHS Connect helps students find clubs, keep track of meetings, and stay in touch with their club members. It also includes the school schedule, flashcards, and a drawing board (to-do list).
 
 > [!IMPORTANT]
 > This is the **development repository** for PHS Connect. Features here may differ from the released app.
