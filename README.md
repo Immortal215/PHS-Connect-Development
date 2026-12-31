@@ -14,7 +14,6 @@ Browse clubs or search by name and interest tags. Open a club’s page to see it
 - Favorite clubs you want to keep track of.
 - Join directly or send a request if the club requires approval.
 - Email a leader from the club’s page.
-- Read announcements from clubs you’ve joined.
 
 ## Club chats
 
